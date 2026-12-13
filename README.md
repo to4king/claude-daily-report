@@ -18,15 +18,16 @@ Claude Code のスケジュール済みタスク（Routines）として動作し
 | 優先度 | ソース | 備考 |
 |---|---|---|
 | メイン | WebSearch（`site:anthropic.com/news`） | 直接アクセスは 403 になるため検索経由で取得 |
-| 補完 | [Claude Code Releases](https://github.com/anthropics/claude-code/releases) | |
-| 補完 | [Python SDK Releases](https://github.com/anthropics/anthropic-sdk-python/releases) | |
-| 補完 | [TypeScript SDK Releases](https://github.com/anthropics/anthropic-sdk-typescript/releases) | |
+| 補完 | [Claude Code Releases](https://github.com/anthropics/claude-code/releases) | WebSearch 経由（`site:github.com/anthropics/claude-code/releases`） |
+| 補完 | [Python SDK Releases](https://github.com/anthropics/anthropic-sdk-python/releases) | WebSearch 経由（`site:github.com/anthropics/anthropic-sdk-python/releases`） |
+| 補完 | [TypeScript SDK Releases](https://github.com/anthropics/anthropic-sdk-typescript/releases) | WebSearch 経由（`site:github.com/anthropics/anthropic-sdk-typescript/releases`） |
 
 ルール:
 
 - 公式以外の二次情報（個人ブログ、SNS、まとめサイト）は採用しない
 - 発表日が前日であることを必ず確認し、古い記事を新着として扱わない
 - 不確実な情報は「未確認」と明記し、憶測で新機能として書かない
+- GitHub Releases は実行環境から直接アクセスできないため WebSearch 経由で確認する。前日付けのリリースを確認できない場合は「未確認」と記載し、「リリースなし」とは断定しない
 
 ### 2. スラッシュコマンド / 標準スキルの紹介
 
